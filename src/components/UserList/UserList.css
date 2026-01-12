@@ -1,0 +1,52 @@
+/* UserList styles - extracted from App.css */
+.users-section {
+  height: 60%;
+  overflow: auto;
+}
+
+.users-section h3 {
+  position: sticky;
+  top: 0;
+  background: white;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px;
+}
+
+.users-list {
+  overflow-y: auto;
+}
+
+.user-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.user-indicator {
+  font-size: 12px;
+  line-height: 1;
+}
+
+.user-indicator.online {
+  color: #4caf50;
+}
+
+.user-indicator.offline {
+  color: #f87171;
+}
+
+.user-name {
+  color: #333;
+}
+
+.no-users {
+  color: #999;
+  font-size: 14px;
+  font-style: italic;
+  padding: 16px 0;
+  text-align: center;
+}
